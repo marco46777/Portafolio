@@ -249,7 +249,7 @@ function App() {
   const sendEmail = (e) => {
     e.preventDefault();
     emailjs.sendForm(
-      'service_zrpshv8',
+      'service_hpccec7',
       'template_246f8nb',
       form.current,
       'kXwi8L90UiJgpY-Gf'
