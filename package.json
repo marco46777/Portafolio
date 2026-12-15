@@ -1,7 +1,9 @@
+
 {
   "name": "portafolio-marco",
   "version": "1.0.0",
   "private": true,
+  "homepage": "https://marco46777.github.io/Portafolio",
   "dependencies": {
     "@emailjs/browser": "^4.4.1",
     "@fortawesome/fontawesome-svg-core": "^6.7.2",
@@ -15,7 +17,9 @@
   },
   "scripts": {
     "start": "react-scripts start",
-    "build": "react-scripts build"
+    "build": "react-scripts build",
+    "predeploy": "npm run build",
+    "deploy": "gh-pages -d build --nojekyll"
   },
   "overrides": {
     "@babel/helpers": "7.29.2"
@@ -28,8 +32,10 @@
     ],
     "development": [
       "last 1 chrome version",
-      "last 1 firefox version",
-      "last 1 safari version"
+      "last 1 firefox version"
     ]
+  },
+  "devDependencies": {
+    "gh-pages": "^6.3.0"
   }
 }
