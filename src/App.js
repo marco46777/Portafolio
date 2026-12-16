@@ -2,9 +2,11 @@ import React, { useRef, useEffect, useState } from 'react';
 import emailjs from '@emailjs/browser';
 import logo from './Code.gif';
 import marco from './Marco-Pica (1).jpg';
-import Re from './Re.JPG'
+import Re from './Re.JPG';
 import m from './mario.PNG'
-import t from './michi.PNG'
+import s from './stay (2).png';
+import u from './u.png';
+import t from './michi.PNG';
 import './App.css';
 import html from './html.png';
 import css from './css.png';
@@ -96,6 +98,14 @@ const texts = {
     p5Nombre: 'Tamagochi',
     p5Desc:
       'Mascota virtual interactiva que puedes alimentar, cuidar y ver evolucionar, creada con HTML, CSS y JavaScript.',
+    // TODO: ajusta nombre y descripción de este proyecto
+    p6Nombre: 'STAY',
+    p6Desc:
+      'STAY es una plataforma web enfocada en la prevención de la deserción estudiantil, que permite identificar factores de riesgo académicos, socioeconómicos, psicológicos y familiares, visualizar indicadores y facilitar el seguimiento de estudiantes por parte de Bienestar Institucional.',
+    // TODO: ajusta nombre y descripción de este proyecto
+    p7Nombre: 'UroSalud',
+    p7Desc:
+      'UroSalud es una plataforma web de gestión médica que permite administrar información de pacientes, organizar procesos y facilitar el acceso a los servicios de salud mediante una interfaz intuitiva y adaptable a diferentes dispositivos.',
 
     // redes
     socialTitulo: 'Puedes Encontrarme en',
@@ -171,6 +181,14 @@ const texts = {
     p5Nombre: 'Tamagotchi',
     p5Desc:
       'Interactive virtual pet that you can feed, take care of and watch evolve, built with HTML, CSS and JavaScript.',
+    // TODO: adjust name and description for this project
+    p6Nombre: 'STAY',
+    p6Desc:
+      'STAY is a web platform focused on preventing student dropout by identifying academic, socioeconomic, psychological, and family risk factors. It allows users to visualize indicators and track students progress through the Student Welfare Department.',
+    // TODO: adjust name and description for this project
+    p7Nombre: 'UroSalud',
+    p7Desc:
+      'UroSalud is a web-based medical management platform designed to manage patient information, organize healthcare processes, and provide easy access to medical services through a responsive and user-friendly interface.',
 
     // social
     socialTitulo: 'You Can Find Me On',
@@ -426,6 +444,34 @@ function App() {
             </a>
             <div className="descripcion3">
               {tr.p5Desc}
+            </div>
+            <div className="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+          </section>
+
+          <section className="Card5">
+            <div className="Maquina">
+              {tr.p6Nombre}
+            </div>
+            {}
+            <a href="https://marco46777.github.io/STAY/" target="_blank" rel="noopener noreferrer">
+              <img src={s} alt={tr.p6Nombre} className="n" />
+            </a>
+            <div className="descripcion3">
+              {tr.p6Desc}
+            </div>
+            <div className="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+          </section>
+
+          <section className="Card5">
+            <div className="Maquina">
+              {tr.p7Nombre}
+            </div>
+            {}
+            <a href="https://marco46777.github.io/Urosalud/" target="_blank" rel="noopener noreferrer">
+              <img src={u} alt={tr.p7Nombre} className="n" />
+            </a>
+            <div className="descripcion3">
+              {tr.p7Desc}
             </div>
             <div className="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
           </section>
