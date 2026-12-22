@@ -7,6 +7,7 @@ import m from './mario.PNG'
 import s from './stay (2).png';
 import u from './u.png';
 import t from './michi.PNG';
+import ia from './orbe.gif';
 import './App.css';
 import html from './html.png';
 import css from './css.png';
@@ -102,10 +103,14 @@ const texts = {
     p6Nombre: 'STAY',
     p6Desc:
       'STAY es una plataforma web enfocada en la prevención de la deserción estudiantil, que permite identificar factores de riesgo académicos, socioeconómicos, psicológicos y familiares, visualizar indicadores y facilitar el seguimiento de estudiantes por parte de Bienestar Institucional.',
-    // TODO: ajusta nombre y descripción de este proyecto
+
     p7Nombre: 'UroSalud',
     p7Desc:
       'UroSalud es una plataforma web de gestión médica que permite administrar información de pacientes, organizar procesos y facilitar el acceso a los servicios de salud mediante una interfaz intuitiva y adaptable a diferentes dispositivos.',
+
+    p8Nombre: 'Jarvis',
+    p8Desc:
+        'Es un asistente inteligente personal que permite interactuar mediante voz o texto, organizar tareas, gestionar citas y consultar información. Cuenta con una interfaz conversacional y funciones de productividad.',
 
     // redes
     socialTitulo: 'Puedes Encontrarme en',
@@ -181,15 +186,17 @@ const texts = {
     p5Nombre: 'Tamagotchi',
     p5Desc:
       'Interactive virtual pet that you can feed, take care of and watch evolve, built with HTML, CSS and JavaScript.',
-    // TODO: adjust name and description for this project
+  
     p6Nombre: 'STAY',
     p6Desc:
       'STAY is a web platform focused on preventing student dropout by identifying academic, socioeconomic, psychological, and family risk factors. It allows users to visualize indicators and track students progress through the Student Welfare Department.',
-    // TODO: adjust name and description for this project
+   
     p7Nombre: 'UroSalud',
     p7Desc:
       'UroSalud is a web-based medical management platform designed to manage patient information, organize healthcare processes, and provide easy access to medical services through a responsive and user-friendly interface.',
-
+    p8Nombre: 'Jarvis',
+    p8Desc:
+     'An intelligent personal assistant that allows users to interact through voice or text, organize tasks, manage appointments, and access information. It features a conversational interface and productivity tools.',
     // social
     socialTitulo: 'You Can Find Me On',
 
@@ -471,13 +478,27 @@ function App() {
               <img src={u} alt={tr.p7Nombre} className="n" />
             </a>
             <div className="descripcion3">
-              {tr.p7Desc}
+              {tr.p8Desc}
             </div>
             <div className="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
           </section>
+  
+           <section className="Card5">
+            <div className="Maquina">
+              {tr.p8Nombre}
+            </div>
+            {}
+            <a href="https://jarvis1-lime.vercel.app/" target="_blank" rel="noopener noreferrer">
+              <img src={ia} alt={tr.p8Nombre} className="n" />
+            </a>
+            <div className="descripcion3">
+              {tr.p8Desc}
+            </div>
+            <div className="tags"><span>React</span><span>Vite</span><span>HTML</span><span>CSS</span><span>JavaScript</span><span>Gemini AI</span></div>
+          </section>
         </div>
-      </div>
 
+   </div>
       {/* REDES SOCIALES */}
       <div className="Cardes" id="social" data-aos="fade-left">
         <div className="hi">
